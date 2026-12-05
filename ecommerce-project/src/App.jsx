@@ -1,10 +1,13 @@
-
+import { Routes } from 'react-router';
 import { Homepage } from './pages/HomePage';
 import './App.css'
 
 function App() {
   return (
-    <Homepage />
+    <Routes>
+      <Routes index element={<Homepage />} />
+      <Routes path="/" element={<Homepage />} />
+    </Routes>
   )
 }
 
