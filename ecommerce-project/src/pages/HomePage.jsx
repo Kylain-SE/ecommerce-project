@@ -1,14 +1,17 @@
 import axios from 'axios';
+import { useEffect, useState } from 'react';
 import { Header } from '../components/Header';
-import { products } from '../../starting-code/data/products';
 import './HomePage.css';
 
 export function Homepage() {
+    const [products, setProucts] = useState();
 
-    fetch('http://localhost:3000/api/products')
-        .then((response) => {
-            (response.data);
-        });
+    useEffect(() => {
+        axios.get('http://localhost:3000/api/products')
+            .then((response) => {
+                setProucts(response.data);
+            });
+    }, []);
 
 
     return (
