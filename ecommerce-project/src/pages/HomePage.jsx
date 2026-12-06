@@ -3,9 +3,8 @@ import { useEffect, useState } from 'react';
 import { Header } from '../components/Header';
 import './HomePage.css';
 
-export function Homepage() {
+export function Homepage({ cart }) {
     const [products, setProucts] = useState();
-    const [cart, setCart] = useState([]);
 
     useEffect(() => {
         axios.get('/api/products')
@@ -13,10 +12,6 @@ export function Homepage() {
                 setProucts(response.data);
             });
 
-        axios.get('/api/cart-items')
-            .then((response) => {
-                setCart(response.data);
-            });
     }, []);
 
 
