@@ -5,12 +5,12 @@ import { formatMoney } from '../utils/money';
 import './HomePage.css';
 
 export function Homepage({ cart }) {
-    const [products, setProucts] = useState();
+    const [products, setProducts] = useState([]);
 
     useEffect(() => {
         axios.get('/api/products')
             .then((response) => {
-                setProucts(response.data);
+                setProducts(response.data);
             });
 
     }, []);
