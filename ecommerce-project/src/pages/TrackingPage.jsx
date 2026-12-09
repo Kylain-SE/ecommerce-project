@@ -1,11 +1,15 @@
+
+import axios from 'axios';
+import { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
 import './TrackingPage.css'
 
-export function TrackingPage() {
+export function TrackingPage({ cart }) {
     return (
         <>
-            <Header />
             <title>Tracking</title>
+
+            <Header cart={cart} />
 
             <div className="tracking-page">
                 <div className="order-tracking">
