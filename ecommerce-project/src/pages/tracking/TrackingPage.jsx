@@ -1,7 +1,5 @@
 
-import axios from 'axios';
-import { useState, useEffect } from 'react';
-import { Header } from '../components/Header';
+import { Header } from '../../components/Header';
 import './TrackingPage.css'
 
 export function TrackingPage({ cart }) {
