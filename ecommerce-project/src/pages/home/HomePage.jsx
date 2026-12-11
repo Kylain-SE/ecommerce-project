@@ -13,7 +13,6 @@ export function Homepage({ cart }) {
             .then((response) => {
                 setProducts(response.data);
             });
-
     }, []);
 
 
