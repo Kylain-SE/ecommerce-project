@@ -11,7 +11,7 @@ export function OrdersPage({ cart }) {
 
     useEffect(() => {
         const fetchOrderData = async () => {
-            const response = await axios.get('./api/orders?expand=products');
+            const response = await axios.get('.https://ecommerce-backend-hhl6.onrender.com/api/orders?expand=products');
             setOrders(response.data);
         };
         fetchOrderData();

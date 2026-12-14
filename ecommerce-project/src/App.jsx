@@ -12,7 +12,7 @@ function App() {
 
   useEffect(() => {
     const fetchAppData = async () => {
-      const response = await axios.get('/api/cart-items?expand=product');
+      const response = await axios.get('https://ecommerce-backend-hhl6.onrender.com/api/cart-items?expand=product');
       setCart(response.data);
     }
 

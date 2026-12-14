@@ -10,7 +10,7 @@ export function Homepage({ cart }) {
 
     useEffect(() => {
         const getHomeData = async () => {
-            const response = await axios.get('/api/products');
+            const response = await axios.get('https://ecommerce-backend-hhl6.onrender.com/api/products');
             setProducts(response.data);
         };
 
