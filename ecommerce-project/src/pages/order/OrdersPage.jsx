@@ -63,7 +63,9 @@ export function OrdersPage({ cart }) {
 
                                             <Fragment key={orderProduct.product.id} >
                                                 <div className="product-image-container">
-                                                    <img src={`orderProduct.https://ecommerce-backend-hhl6.onrender.com/product.image`} />
+                                                    <img
+                                                        src={`https://ecommerce-backend-hhl6.onrender.com${orderProduct.product.image}`}
+                                                    />
                                                 </div>
 
                                                 <div className="product-details">

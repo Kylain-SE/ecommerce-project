@@ -20,7 +20,7 @@ export function OrderSummary({ cart, deliveryOptions }) {
 
                         <div className="cart-item-details-grid">
                             <img className="product-image"
-                                src={`cartItem.https://ecommerce-backend-hhl6.onrender.com/product.image`} />
+                                src={`https://ecommerce-backend-hhl6.onrender.com${cartItem.product.image}`} />
 
                             <div className="cart-item-details">
                                 <div className="product-name">
