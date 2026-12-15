@@ -6,7 +6,7 @@ export function ProductsGrid({ products }) {
                 return (
                     <div key={product.id} className="product-container">
                         <div className="product-image-container" >
-                            <img className="product-image" src={product.image} />
+                            <img className="product-image" src={`https://ecommerce-backend-hhl6.onrender.com/product.image`} />
                         </div >
 
                         <div className="product-name limit-text-to-2-lines" >
